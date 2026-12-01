@@ -1,7 +1,7 @@
 ansicolor:542.v03d235fee02d
 antisamy-markup-formatter:173.v680e3a_b_69ff3
 apache-httpcomponents-client-4-api:4.5.14-269.vfa_2321039a_83
-apache-httpcomponents-client-5-api:5.6.5-209.vd1010d57ee17
+apache-httpcomponents-client-5-api:5.6.5-210.vb_95c2c3fa_6c7
 authentication-tokens:1.144.v5ff4a_5ec5c33
 azure-ad:723.v212c114e2fb_f
 azure-artifact-manager:256.v6fd858b_dd8f9
@@ -31,7 +31,7 @@ blueocean-rest-impl:1.27.26
 blueocean-rest:1.27.26
 blueocean-web:1.27.26
 blueocean:1.27.26
-bouncycastle-api:2.30.1.86.2-310.v4655f6742752
+bouncycastle-api:2.30.1.87-312.v7904f076cdfd
 branch-api:2.1303.v9f3b_95dc329d
 build-monitor-plugin:1176.vfd8241782a_0a_
 checks-api:441.v54e82638ca_71
@@ -40,12 +40,12 @@ cloudbees-bitbucket-branch-source:937.4.0
 cloudbees-disk-usage-simple:275.v56e74c9dd0d3
 cloudbees-folder:6.1107.v31f8955765c8
 command-launcher:144.vb_6cb_566c6c04
-configuration-as-code:2151.va_012b_08f3cc4
+configuration-as-code:2153.v419360f1db_66
 copyartifact:805.v9d1393350780
 credentials-binding:728.v902a_273b_8947
 credentials:1521.v1e4763284417
-dark-theme:652.vea_da_dfea_e769
-display-url-api:2.217.va_6b_de84cc74b_
+dark-theme:718.ve3a_e9f46de71
+display-url-api:2.226.vff1391f4a_9c4
 docker-commons:477.v289085a_b_6896
 docker-workflow:653.v2f2c08eff0ec
 durable-task:686.v80ff80875b_82
@@ -69,9 +69,9 @@ instance-identity:203.v15e81a_1b_7a_38
 jackson2-api:2.22.4-449.v4ee9f4ec4123
 jacoco:3.3.7
 jaxb:2.3.9-143.v5979df3304e6
-javadoc:354.vee1a_660b_4990
+javadoc:412.vfb_3b_0b_829063
 javax-mail-api:1.6.2-11
-jdk-tool:83.v417146707a_3d
+jdk-tool:105.v6cc391d48d4c
 jenkins-design-language:1.27.26
 jjwt-api:0.13.0-141.vd58b_a_9592b_6c
 job-dsl:3752.vb_199526b_20c3
@@ -79,11 +79,11 @@ job-restrictions:242.v6edda_c9e4ca_f
 jobcacher:847.v4db_09c58b_7b_3
 jobcacher-azure-storage:33.vd1d60ffa_d4ee
 jsch:0.2.16-95.v3eecb_55fa_b_78
-junit:1466.v0643b_53583d2
+junit:1467.v1b_59deb_c0280
 kubernetes-client-api:7.3.1-256.v788a_0b_787114
 kubernetes-credentials:207.v492f58828b_ed
 kubernetes:4560.vc25b_83890c34
-lockable-resources:1611.vd91dca_329d61
+lockable-resources:1612.ve6a_40d240718
 mailer:534.v1b_36f5864073
 matrix-auth:3.3
 matrix-project:954.v656d2cf610c4
@@ -94,7 +94,7 @@ opentelemetry:3.1605.v37c3e29857e5
 pipeline-build-step:605.v00486e8f4b_3e
 pipeline-github-lib:65.v203688e7727e
 pipeline-graph-analysis:254.v0f63a_a_447dca_
-pipeline-graph-view:1150.v3e57e663e734
+pipeline-graph-view:1152.ve452d3d08f98
 pipeline-groovy-lib:822.vc95f70dea_db_7
 pipeline-input-step:568.v0c9db_2652741
 pipeline-milestone-step:152.v6e22b_8cfc66c
@@ -114,7 +114,7 @@ saml:4.623.v7875d61cd9f5
 sauce-ondemand:2.3.0
 scm-api:732.v830c71a_cfed3
 script-security:1436.1438.v3dc5ef7d16f2
-slack:795.v4b_9705b_e6d47
+slack:857.v586f3c9318f2
 snakeyaml-api:2.7-152.vc672728cf536
 sonar:2.19.1
 sse-gateway:1.29
@@ -124,7 +124,7 @@ structs:362.va_b_695ef4fdf9
 support-core:1876.va_195a_b_645f3f
 timestamper:1.30
 token-macro:477.vd4f0dc3cb_cf1
-theme-manager:368.v587224fde1f6
+theme-manager:369.v7cc1d6d0b_601
 trilead-api:2.284.v1974ea_324382
 variant:70.va_d9f17f859e0
 windows-azure-storage:535.v20d12167fa_70
