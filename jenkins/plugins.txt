@@ -36,7 +36,7 @@ branch-api:2.1303.v9f3b_95dc329d
 build-monitor-plugin:1176.vfd8241782a_0a_
 checks-api:441.v54e82638ca_71
 cloud-stats:423.v63f017a_f582c
-cloudbees-bitbucket-branch-source:937.4.0
+cloudbees-bitbucket-branch-source:938.0.0
 cloudbees-disk-usage-simple:275.v56e74c9dd0d3
 cloudbees-folder:6.1107.v31f8955765c8
 command-launcher:144.vb_6cb_566c6c04
@@ -59,7 +59,7 @@ git:5.11.0
 github-api:1.330-492.v3941a_032db_2a_
 github-branch-source:1988.v87ea_66346560
 github-checks:717.v107022b_fe5fb_
-github:1.47.0
+github:1.48.0
 github-scm-trait-notification-context:45.v8ef831829589
 github-scm-filter-aged-refs:59.vc6b_39c26988c
 handy-uri-templates-2-api:2.1.8-38.vcea_5d521d5f3
@@ -91,7 +91,7 @@ maven-plugin:3.28
 metrics:4.2.37-494.v06f9a_939d33a_
 monitoring:2.9.1
 opentelemetry:3.1605.v37c3e29857e5
-pipeline-build-step:605.v00486e8f4b_3e
+pipeline-build-step:609.v509153b_3e9ed
 pipeline-github-lib:65.v203688e7727e
 pipeline-graph-analysis:254.v0f63a_a_447dca_
 pipeline-graph-view:1152.ve452d3d08f98
@@ -136,5 +136,5 @@ workflow-durable-task-step:1479.v56e587f413a_7
 workflow-job:1624.ve973eb_34e031
 workflow-multibranch:842.v3a_b_59b_57b_e6e
 workflow-scm-step:487.v41313a_96b_65d
-workflow-step-api:724.v538c2362b_dfb_
+workflow-step-api:730.vdc9cb_b_1ea_43a_
 workflow-support:1035.v6a_23b_e298a_5d
